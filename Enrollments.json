@@ -1,0 +1,22 @@
+[
+    {
+        "first_name": "Charlie",
+        "last_name": "Evans",
+        "course_name": "Basket Weaving 101"
+    },
+    {
+        "first_name": "Charlie",
+        "last_name": "Brown",
+        "course_name": "Under Water Basket Weaving"
+    },
+    {
+        "first_name": "Vic",
+        "last_name": "Vu",
+        "course_name": "Python 100"
+    },
+    {
+        "first_name": "Sue",
+        "last_name": "Salias",
+        "course_name": "Calculus"
+    }
+]
